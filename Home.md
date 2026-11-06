@@ -7,8 +7,8 @@
 
 ## Используемые репозитории
 
-- [practice1](https://github.com/mirea-ivosipov-team/practice1) — исходный код и задачи.
-- [Docs](https://github.com/mirea-ivosipov-team/Docs) — документация.
+- [practice1](https://github.com/MIREA-Osipova-LN/practice1) — исходный код и задачи.
+- [Docs](https://github.com/MIREA-Osipova-LN/Docs) — документация.
 
 ## Тестовые данные
 
